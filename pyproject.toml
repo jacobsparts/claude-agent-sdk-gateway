@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-agent-sdk-gateway"
+version = "0.1.0"
+description = "Stateless OpenAI Responses gateway backed by the Claude Agent SDK"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["claude-agent-sdk==0.2.190"]
+
+[project.scripts]
+claude-agent-sdk-gateway = "gateway:main"
+
+[tool.setuptools]
+py-modules = ["gateway"]
